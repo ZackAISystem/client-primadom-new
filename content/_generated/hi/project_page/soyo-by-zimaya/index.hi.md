@@ -1,0 +1,10 @@
+---
+title: "Soyo By Zimaya"
+layout: "primadom-project-page-v2"
+project_slug: "soyo-by-zimaya"
+page_id: "page_project_soyo-by-zimaya_hi"
+url: "/hi/projects/soyo-by-zimaya/"
+build:
+  render: always
+  list: never
+---

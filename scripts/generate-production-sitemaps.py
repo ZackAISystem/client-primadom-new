@@ -9,7 +9,7 @@ from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parents[1]
 
-EXPECTED = 22499
+EXPECTED = 22799
 SITEMAP_EXPECTED = EXPECTED + 1
 DOMAIN = "https://primadom.ai"
 

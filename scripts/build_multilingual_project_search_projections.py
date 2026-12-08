@@ -732,7 +732,7 @@ for lang, pages in all_pages.items():
         relation_mismatch
     )
 
-    if len(rows) != 2571:
+    if len(rows) != 2871:
         errors.append(
             f"{lang}: "
             f"rows={len(rows)}"

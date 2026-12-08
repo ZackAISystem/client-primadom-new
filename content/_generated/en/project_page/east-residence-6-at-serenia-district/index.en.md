@@ -1,0 +1,10 @@
+---
+title: "East Residence 6 At Serenia District"
+layout: "primadom-project-page-v2"
+project_slug: "east-residence-6-at-serenia-district"
+page_id: "page_project_east-residence-6-at-serenia-district_en"
+url: "/en/projects/east-residence-6-at-serenia-district/"
+build:
+  render: always
+  list: never
+---
