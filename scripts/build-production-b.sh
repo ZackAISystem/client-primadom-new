@@ -9,7 +9,7 @@ FINAL="$ROOT/public"
 
 LANGS=(es fr de ar)
 
-EXPECTED=22499
+EXPECTED=22799
 
 cleanup() {
   rm -rf "$WORK"
@@ -357,7 +357,7 @@ check_language() {
   printf "District Comparison:   %s / 750\n"  "$DISTCOMP"
   printf "Buyer Scenarios:       %s / 2085\n" "$BUYERS"
   printf "Project Comparison:    %s / 2250\n" "$PROJCOMP"
-  printf "Project:               %s / 2571\n" "$PROJECT"
+  printf "Project:               %s / 2871\n" "$PROJECT"
   printf "AI Answer:             %s / 1481\n" "$AIANSWER"
   printf "Property Type:         %s / 1398\n" "$PROPERTYTYPE"
   printf "Budget:                %s / 3568\n" "$BUDGET"
@@ -365,7 +365,7 @@ check_language() {
 
   echo "----------------------------------------"
 
-  printf "TOTAL BUSINESS HTML:   %s / 22499\n" "$TOTAL"
+  printf "TOTAL BUSINESS HTML:   %s / 22799\n" "$TOTAL"
 
   if [ "$DISTRICT" -ne 301 ] \
     || [ "$DEVELOPER" -ne 509 ] \
@@ -373,12 +373,12 @@ check_language() {
     || [ "$DISTCOMP" -ne 750 ] \
     || [ "$BUYERS" -ne 2085 ] \
     || [ "$PROJCOMP" -ne 2250 ] \
-    || [ "$PROJECT" -ne 2571 ] \
+    || [ "$PROJECT" -ne 2871 ] \
     || [ "$AIANSWER" -ne 1481 ] \
     || [ "$PROPERTYTYPE" -ne 1398 ] \
     || [ "$BUDGET" -ne 3568 ] \
     || [ "$INTENT" -ne 7036 ] \
-    || [ "$TOTAL" -ne 22499 ]; then
+    || [ "$TOTAL" -ne 22799 ]; then
 
     echo "ERROR — $(printf '%s' "$LANG" | tr '[:lower:]' '[:upper:]') business count mismatch"
     exit 1
