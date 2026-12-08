@@ -1,0 +1,10 @@
+---
+title: "Y Views At Bayn"
+layout: "primadom-project-page-v2"
+project_slug: "y-views-at-bayn"
+page_id: "page_project_y-views-at-bayn_de"
+url: "/de/projects/y-views-at-bayn/"
+build:
+  render: always
+  list: never
+---
