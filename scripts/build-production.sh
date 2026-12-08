@@ -101,13 +101,13 @@ ZH_ROUTES="$(
 echo "ZH JSON:   $ZH_JSON"
 echo "ZH ROUTES: $ZH_ROUTES"
 
-if [ "$ZH_JSON" -ne 22499 ]; then
-  echo "ERROR: expected 22499 ZH JSON files"
+if [ "$ZH_JSON" -ne 22799 ]; then
+  echo "ERROR: expected 22799 ZH JSON files"
   exit 1
 fi
 
-if [ "$ZH_ROUTES" -ne 22499 ]; then
-  echo "ERROR: expected 22499 ZH routes"
+if [ "$ZH_ROUTES" -ne 22799 ]; then
+  echo "ERROR: expected 22799 ZH routes"
   exit 1
 fi
 
@@ -402,12 +402,12 @@ echo "Developer Comparison:   $ZH_DEV_COMP / 550"
 echo "District Comparison:    $ZH_DIST_COMP / 750"
 echo "Buyer Scenarios:        $ZH_BUYER / 2085"
 echo "Project Comparison:     $ZH_PROJECT_COMP / 2250"
-echo "Project:                $ZH_PROJECT / 2571"
+echo "Project:                $ZH_PROJECT / 2871"
 echo "AI Answer:              $ZH_AI / 1481"
 echo "Property Type:          $ZH_PROPERTY_TYPE / 1398"
 echo "Budget:                 $ZH_BUDGET / 3568"
 echo "Intent:                 $ZH_INTENT / 7036"
-echo "ZH AI TOTAL:            $ZH_AI_TOTAL / 22499"
+echo "ZH AI TOTAL:            $ZH_AI_TOTAL / 22799"
 
 test -f "$ROOT/public/index.html"
 test -f "$ROOT/public/robots.txt"
@@ -446,7 +446,7 @@ if [ "$HI" -lt 22508 ]; then
   exit 1
 fi
 
-if [ "$ZH" -lt 22500 ]; then
+if [ "$ZH" -lt 22800 ]; then
   echo "ERROR: ZH output is unexpectedly small"
   exit 1
 fi
@@ -457,14 +457,14 @@ if [ "$ZH_DEV_COMP" -ne 550 ]; then exit 1; fi
 if [ "$ZH_DIST_COMP" -ne 750 ]; then exit 1; fi
 if [ "$ZH_BUYER" -ne 2085 ]; then exit 1; fi
 if [ "$ZH_PROJECT_COMP" -ne 2250 ]; then exit 1; fi
-if [ "$ZH_PROJECT" -ne 2571 ]; then exit 1; fi
+if [ "$ZH_PROJECT" -ne 2871 ]; then exit 1; fi
 if [ "$ZH_AI" -ne 1481 ]; then exit 1; fi
 if [ "$ZH_PROPERTY_TYPE" -ne 1398 ]; then exit 1; fi
 if [ "$ZH_BUDGET" -ne 3568 ]; then exit 1; fi
 if [ "$ZH_INTENT" -ne 7036 ]; then exit 1; fi
 
-if [ "$ZH_AI_TOTAL" -ne 22499 ]; then
-  echo "ERROR: ZH AI page total != 22499"
+if [ "$ZH_AI_TOTAL" -ne 22799 ]; then
+  echo "ERROR: ZH AI page total != 22799"
   exit 1
 fi
 
